@@ -71,7 +71,7 @@ $ cast --help
     1. These will not work on zksync
 
 2. Write tests
-    1. Lccal Chain
+    1. Local Chain
     2. Forked Testnest 
     3. Forked Mainnet
 
