@@ -1,0 +1,1352 @@
+Compiling 43 files with Solc 0.8.19
+Solc 0.8.19 finished in 2.01s
+Compiler run successful!
+Analysing contracts...
+Running tests...
+
+Ran 7 tests for test/unit/RaffleTest.t.sol:RaffleTest
+[PASS] testCheckUpKeepEnoughTimeHasPassed() (gas: 254)
+[PASS] testCheckUpKeepReturnsFalseIfItHasNoBalance() (gas: 21109)
+[PASS] testCheckUpKeepReturnsFalseIfRafleIsNotOpen() (gas: 227208)
+[PASS] testDontAllowPlayersToEnterWhileRaffleIsCalculating() (gas: 231932)
+[PASS] testRaffleInitializesInOpenState() (gas: 8134)
+[PASS] testRaffleRecordsPlayersWhenTheyEnter() (gas: 69493)
+[PASS] testRaffleRevertWhenNotEnoughETHPaid() (gas: 11132)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 4.83ms (1.98ms CPU time)
+
+Ran 1 test suite in 5.63ms (4.83ms CPU time): 7 tests passed, 0 failed, 0 skipped (7 total tests)
+Uncovered for script/DeployRaffle.s.sol:
+- Line (location: source ID 37, lines 12..15, bytes 377..432, hits: 0)
+- Function "run" (location: source ID 37, lines 12..15, bytes 377..432, hits: 0)
+- Line (location: source ID 37, lines 13..14, bytes 409..425, hits: 0)
+- Statement (location: source ID 37, lines 13..14, bytes 409..425, hits: 0)
+- Branch (branch: 0, path: 0) (location: source ID 37, lines 20..33, bytes 678..1184, hits: 0)
+- Line (location: source ID 37, lines 21..22, bytes 692..756, hits: 0)
+- Statement (location: source ID 37, lines 21..22, bytes 692..756, hits: 0)
+- Statement (location: source ID 37, lines 21..22, bytes 732..756, hits: 0)
+- Line (location: source ID 37, lines 22..24, bytes 770..896, hits: 0)
+- Statement (location: source ID 37, lines 22..24, bytes 770..896, hits: 0)
+- Line (location: source ID 37, lines 26..27, bytes 947..1005, hits: 0)
+- Statement (location: source ID 37, lines 26..27, bytes 947..1005, hits: 0)
+- Statement (location: source ID 37, lines 26..27, bytes 983..1005, hits: 0)
+- Line (location: source ID 37, lines 27..32, bytes 1019..1173, hits: 0)
+- Statement (location: source ID 37, lines 27..32, bytes 1019..1173, hits: 0)
+
+Uncovered for script/HelperConfig.s.sol:
+- Line (location: source ID 38, lines 40..51, bytes 1178..1568, hits: 0)
+- Function "getConfigByChainID" (location: source ID 38, lines 40..51, bytes 1178..1568, hits: 0)
+- Branch (branch: 0, path: 0) (location: source ID 38, lines 43..46, bytes 1343..1398, hits: 0)
+- Branch (branch: 0, path: 1) (location: source ID 38, lines 43..49, bytes 1285..1504, hits: 0)
+- Line (location: source ID 38, lines 44..45, bytes 1357..1387, hits: 0)
+- Statement (location: source ID 38, lines 44..45, bytes 1357..1387, hits: 0)
+- Branch (branch: 1, path: 1) (location: source ID 38, lines 45..49, bytes 1404..1531, hits: 0)
+- Line (location: source ID 38, lines 48..49, bytes 1514..1551, hits: 0)
+- Statement (location: source ID 38, lines 48..49, bytes 1514..1551, hits: 0)
+- Line (location: source ID 38, lines 73..108, bytes 2403..3589, hits: 0)
+- Function "getOrCreateAnvilETHConfig" (location: source ID 38, lines 73..108, bytes 2403..3589, hits: 0)
+
+Uncovered for script/Interactions.s.sol:
+- Line (location: source ID 39, lines 11..18, bytes 484..801, hits: 0)
+- Function "createSubscriptionUsingConfig" (location: source ID 39, lines 11..18, bytes 484..801, hits: 0)
+- Line (location: source ID 39, lines 12..13, bytes 569..615, hits: 0)
+- Statement (location: source ID 39, lines 12..13, bytes 569..615, hits: 0)
+- Statement (location: source ID 39, lines 12..13, bytes 597..615, hits: 0)
+- Line (location: source ID 39, lines 13..14, bytes 625..689, hits: 0)
+- Statement (location: source ID 39, lines 13..14, bytes 625..689, hits: 0)
+- Line (location: source ID 39, lines 15..16, bytes 700..754, hits: 0)
+- Statement (location: source ID 39, lines 15..16, bytes 700..754, hits: 0)
+- Statement (location: source ID 39, lines 15..16, bytes 720..754, hits: 0)
+- Line (location: source ID 39, lines 16..17, bytes 764..794, hits: 0)
+- Statement (location: source ID 39, lines 16..17, bytes 764..794, hits: 0)
+- Line (location: source ID 39, lines 19..35, bytes 807..1347, hits: 0)
+- Function "createSubscription" (location: source ID 39, lines 19..35, bytes 807..1347, hits: 0)
+- Line (location: source ID 39, lines 22..23, bytes 917..980, hits: 0)
+- Statement (location: source ID 39, lines 22..23, bytes 917..980, hits: 0)
+- Line (location: source ID 39, lines 23..24, bytes 990..1009, hits: 0)
+- Statement (location: source ID 39, lines 23..24, bytes 990..1009, hits: 0)
+- Line (location: source ID 39, lines 24..26, bytes 1019..1107, hits: 0)
+- Statement (location: source ID 39, lines 24..26, bytes 1019..1107, hits: 0)
+- Statement (location: source ID 39, lines 24..26, bytes 1035..1107, hits: 0)
+- Line (location: source ID 39, lines 26..27, bytes 1117..1135, hits: 0)
+- Statement (location: source ID 39, lines 26..27, bytes 1117..1135, hits: 0)
+- Line (location: source ID 39, lines 28..29, bytes 1146..1192, hits: 0)
+- Statement (location: source ID 39, lines 28..29, bytes 1146..1192, hits: 0)
+- Line (location: source ID 39, lines 29..32, bytes 1202..1299, hits: 0)
+- Statement (location: source ID 39, lines 29..32, bytes 1202..1299, hits: 0)
+- Line (location: source ID 39, lines 33..34, bytes 1310..1340, hits: 0)
+- Statement (location: source ID 39, lines 33..34, bytes 1310..1340, hits: 0)
+- Line (location: source ID 39, lines 36..39, bytes 1353..1423, hits: 0)
+- Function "run" (location: source ID 39, lines 36..39, bytes 1353..1423, hits: 0)
+- Line (location: source ID 39, lines 37..38, bytes 1385..1416, hits: 0)
+- Statement (location: source ID 39, lines 37..38, bytes 1385..1416, hits: 0)
+- Line (location: source ID 39, lines 44..51, bytes 1536..1921, hits: 0)
+- Function "fundSubscriptionUsingConfig" (location: source ID 39, lines 44..51, bytes 1536..1921, hits: 0)
+- Line (location: source ID 39, lines 45..46, bytes 1592..1638, hits: 0)
+- Statement (location: source ID 39, lines 45..46, bytes 1592..1638, hits: 0)
+- Statement (location: source ID 39, lines 45..46, bytes 1620..1638, hits: 0)
+- Line (location: source ID 39, lines 46..47, bytes 1648..1712, hits: 0)
+- Statement (location: source ID 39, lines 46..47, bytes 1648..1712, hits: 0)
+- Line (location: source ID 39, lines 47..48, bytes 1722..1786, hits: 0)
+- Statement (location: source ID 39, lines 47..48, bytes 1722..1786, hits: 0)
+- Line (location: source ID 39, lines 48..49, bytes 1796..1845, hits: 0)
+- Statement (location: source ID 39, lines 48..49, bytes 1796..1845, hits: 0)
+- Line (location: source ID 39, lines 49..50, bytes 1855..1914, hits: 0)
+- Statement (location: source ID 39, lines 49..50, bytes 1855..1914, hits: 0)
+- Line (location: source ID 39, lines 52..80, bytes 1927..2759, hits: 0)
+- Function "fundSubscription" (location: source ID 39, lines 52..80, bytes 1927..2759, hits: 0)
+- Line (location: source ID 39, lines 57..58, bytes 2067..2119, hits: 0)
+- Statement (location: source ID 39, lines 57..58, bytes 2067..2119, hits: 0)
+- Line (location: source ID 39, lines 58..59, bytes 2129..2181, hits: 0)
+- Statement (location: source ID 39, lines 58..59, bytes 2129..2181, hits: 0)
+- Line (location: source ID 39, lines 59..60, bytes 2191..2232, hits: 0)
+- Statement (location: source ID 39, lines 59..60, bytes 2191..2232, hits: 0)
+- Line (location: source ID 39, lines 61..62, bytes 2247..2278, hits: 0)
+- Statement (location: source ID 39, lines 61..62, bytes 2247..2278, hits: 0)
+- Branch (branch: 0, path: 0) (location: source ID 39, lines 61..71, bytes 2280..2502, hits: 0)
+- Branch (branch: 0, path: 1) (location: source ID 39, lines 61..78, bytes 2243..2716, hits: 0)
+- Line (location: source ID 39, lines 62..63, bytes 2294..2313, hits: 0)
+- Statement (location: source ID 39, lines 62..63, bytes 2294..2313, hits: 0)
+- Line (location: source ID 39, lines 64..68, bytes 2328..2458, hits: 0)
+- Statement (location: source ID 39, lines 64..68, bytes 2328..2458, hits: 0)
+- Line (location: source ID 39, lines 69..70, bytes 2473..2491, hits: 0)
+- Statement (location: source ID 39, lines 69..70, bytes 2473..2491, hits: 0)
+- Line (location: source ID 39, lines 71..72, bytes 2522..2541, hits: 0)
+- Statement (location: source ID 39, lines 71..72, bytes 2522..2541, hits: 0)
+- Line (location: source ID 39, lines 72..77, bytes 2555..2710, hits: 0)
+- Statement (location: source ID 39, lines 72..77, bytes 2555..2710, hits: 0)
+- Line (location: source ID 39, lines 77..78, bytes 2724..2742, hits: 0)
+- Statement (location: source ID 39, lines 77..78, bytes 2724..2742, hits: 0)
+- Line (location: source ID 39, lines 81..84, bytes 2765..2833, hits: 0)
+- Function "run" (location: source ID 39, lines 81..84, bytes 2765..2833, hits: 0)
+- Line (location: source ID 39, lines 82..83, bytes 2797..2826, hits: 0)
+- Statement (location: source ID 39, lines 82..83, bytes 2797..2826, hits: 0)
+- Line (location: source ID 39, lines 87..93, bytes 2874..3211, hits: 0)
+- Function "addConsumerUsingConfig" (location: source ID 39, lines 87..93, bytes 2874..3211, hits: 0)
+- Line (location: source ID 39, lines 88..89, bytes 2953..2999, hits: 0)
+- Statement (location: source ID 39, lines 88..89, bytes 2953..2999, hits: 0)
+- Statement (location: source ID 39, lines 88..89, bytes 2981..2999, hits: 0)
+- Line (location: source ID 39, lines 89..90, bytes 3009..3064, hits: 0)
+- Statement (location: source ID 39, lines 89..90, bytes 3009..3064, hits: 0)
+- Line (location: source ID 39, lines 90..91, bytes 3074..3138, hits: 0)
+- Statement (location: source ID 39, lines 90..91, bytes 3074..3138, hits: 0)
+- Line (location: source ID 39, lines 91..92, bytes 3148..3204, hits: 0)
+- Statement (location: source ID 39, lines 91..92, bytes 3148..3204, hits: 0)
+- Line (location: source ID 39, lines 110..117, bytes 3724..3947, hits: 0)
+- Function "run" (location: source ID 39, lines 110..117, bytes 3724..3947, hits: 0)
+- Line (location: source ID 39, lines 111..115, bytes 3758..3886, hits: 0)
+- Statement (location: source ID 39, lines 111..115, bytes 3758..3886, hits: 0)
+- Statement (location: source ID 39, lines 111..115, bytes 3789..3886, hits: 0)
+- Line (location: source ID 39, lines 115..116, bytes 3896..3940, hits: 0)
+- Statement (location: source ID 39, lines 115..116, bytes 3896..3940, hits: 0)
+
+Uncovered for src/Raffle.sol:
+- Branch (branch: 2, path: 0) (location: source ID 40, lines 138..141, bytes 4466..4499, hits: 0)
+- Line (location: source ID 40, lines 139..140, bytes 4480..4488, hits: 0)
+- Statement (location: source ID 40, lines 139..140, bytes 4480..4488, hits: 0)
+- Branch (branch: 3, path: 0) (location: source ID 40, lines 143..150, bytes 4577..4759, hits: 0)
+- Line (location: source ID 40, lines 144..149, bytes 4591..4748, hits: 0)
+- Statement (location: source ID 40, lines 144..149, bytes 4591..4748, hits: 0)
+- Line (location: source ID 40, lines 169..191, bytes 5555..6318, hits: 0)
+- Function "fulfillRandomWords" (location: source ID 40, lines 169..191, bytes 5555..6318, hits: 0)
+- Line (location: source ID 40, lines 177..178, bytes 5760..5817, hits: 0)
+- Statement (location: source ID 40, lines 177..178, bytes 5760..5817, hits: 0)
+- Statement (location: source ID 40, lines 177..178, bytes 5784..5817, hits: 0)
+- Line (location: source ID 40, lines 178..179, bytes 5827..5882, hits: 0)
+- Statement (location: source ID 40, lines 178..179, bytes 5827..5882, hits: 0)
+- Line (location: source ID 40, lines 179..180, bytes 5892..5921, hits: 0)
+- Statement (location: source ID 40, lines 179..180, bytes 5892..5921, hits: 0)
+- Line (location: source ID 40, lines 180..181, bytes 5931..5963, hits: 0)
+- Statement (location: source ID 40, lines 180..181, bytes 5931..5963, hits: 0)
+- Line (location: source ID 40, lines 181..182, bytes 5973..6009, hits: 0)
+- Statement (location: source ID 40, lines 181..182, bytes 5973..6009, hits: 0)
+- Line (location: source ID 40, lines 182..183, bytes 6019..6052, hits: 0)
+- Statement (location: source ID 40, lines 182..183, bytes 6019..6052, hits: 0)
+- Line (location: source ID 40, lines 183..184, bytes 6062..6095, hits: 0)
+- Statement (location: source ID 40, lines 183..184, bytes 6062..6095, hits: 0)
+- Line (location: source ID 40, lines 186..187, bytes 6162..6232, hits: 0)
+- Statement (location: source ID 40, lines 186..187, bytes 6162..6232, hits: 0)
+- Statement (location: source ID 40, lines 186..187, bytes 6181..6232, hits: 0)
+- Line (location: source ID 40, lines 187..188, bytes 6246..6254, hits: 0)
+- Statement (location: source ID 40, lines 187..188, bytes 6246..6254, hits: 0)
+- Branch (branch: 4, path: 0) (location: source ID 40, lines 187..190, bytes 6256..6312, hits: 0)
+- Line (location: source ID 40, lines 188..189, bytes 6270..6301, hits: 0)
+- Statement (location: source ID 40, lines 188..189, bytes 6270..6301, hits: 0)
+- Line (location: source ID 40, lines 192..195, bytes 6324..6419, hits: 0)
+- Function "getEntranceFee" (location: source ID 40, lines 192..195, bytes 6324..6419, hits: 0)
+- Line (location: source ID 40, lines 193..194, bytes 6392..6412, hits: 0)
+- Statement (location: source ID 40, lines 193..194, bytes 6392..6412, hits: 0)
+
+Uncovered for test/mocks/LinkTokens.sol:
+- Line (location: source ID 41, lines 23..26, bytes 559..640, hits: 0)
+- Function "mint" (location: source ID 41, lines 23..26, bytes 559..640, hits: 0)
+- Line (location: source ID 41, lines 24..25, bytes 617..633, hits: 0)
+- Statement (location: source ID 41, lines 24..25, bytes 617..633, hits: 0)
+- Line (location: source ID 41, lines 40..53, bytes 1063..1474, hits: 0)
+- Function "transferAndCall" (location: source ID 41, lines 40..53, bytes 1063..1474, hits: 0)
+- Line (location: source ID 41, lines 45..46, bytes 1215..1242, hits: 0)
+- Statement (location: source ID 41, lines 45..46, bytes 1215..1242, hits: 0)
+- Line (location: source ID 41, lines 47..48, bytes 1310..1355, hits: 0)
+- Statement (location: source ID 41, lines 47..48, bytes 1310..1355, hits: 0)
+- Line (location: source ID 41, lines 48..49, bytes 1369..1384, hits: 0)
+- Statement (location: source ID 41, lines 48..49, bytes 1369..1384, hits: 0)
+- Branch (branch: 0, path: 0) (location: source ID 41, lines 48..51, bytes 1386..1447, hits: 0)
+- Line (location: source ID 41, lines 49..50, bytes 1400..1436, hits: 0)
+- Statement (location: source ID 41, lines 49..50, bytes 1400..1436, hits: 0)
+- Line (location: source ID 41, lines 51..52, bytes 1456..1467, hits: 0)
+- Statement (location: source ID 41, lines 51..52, bytes 1456..1467, hits: 0)
+- Line (location: source ID 41, lines 56..64, bytes 1496..1732, hits: 0)
+- Function "contractFallback" (location: source ID 41, lines 56..64, bytes 1496..1732, hits: 0)
+- Line (location: source ID 41, lines 61..62, bytes 1619..1664, hits: 0)
+- Statement (location: source ID 41, lines 61..62, bytes 1619..1664, hits: 0)
+- Line (location: source ID 41, lines 62..63, bytes 1674..1725, hits: 0)
+- Statement (location: source ID 41, lines 62..63, bytes 1674..1725, hits: 0)
+- Line (location: source ID 41, lines 65..72, bytes 1738..1937, hits: 0)
+- Function "isContract" (location: source ID 41, lines 65..72, bytes 1738..1937, hits: 0)
+- Line (location: source ID 41, lines 66..67, bytes 1819..1833, hits: 0)
+- Statement (location: source ID 41, lines 66..67, bytes 1819..1833, hits: 0)
+- Line (location: source ID 41, lines 68..69, bytes 1866..1894, hits: 0)
+- Statement (location: source ID 41, lines 68..69, bytes 1866..1894, hits: 0)
+- Line (location: source ID 41, lines 70..71, bytes 1913..1930, hits: 0)
+- Statement (location: source ID 41, lines 70..71, bytes 1913..1930, hits: 0)
+- Statement (location: source ID 41, lines 70..71, bytes 1920..1930, hits: 0)
+
+Anchors for Contract "IOwnable" (solc 0.8.19, source ID 4):
+
+Anchors for Contract "DevOpsTools" (solc 0.8.19, source ID 34):
+
+Anchors for Contract "AggregatorV3Interface" (solc 0.8.19, source ID 2):
+
+Anchors for Contract "StdCheatsSafe" (solc 0.8.19, source ID 18):
+
+Anchors for Contract "StdConstants" (solc 0.8.19, source ID 19):
+
+Anchors for Contract "IMulticall3" (solc 0.8.19, source ID 32):
+
+Anchors for Contract "StringUtils" (solc 0.8.19, source ID 35):
+
+Anchors for Contract "StdUtils" (solc 0.8.19, source ID 27):
+
+Anchors for Contract "StdInvariant" (solc 0.8.19, source ID 21):
+
+Anchors for Contract "VRFV2PlusClient" (solc 0.8.19, source ID 12):
+
+Anchors for Contract "stdToml" (solc 0.8.19, source ID 26):
+
+Anchors for Contract "Test" (solc 0.8.19, source ID 28):
+
+Anchors for Contract "ERC677Receiver" (solc 0.8.19, source ID 41):
+
+Anchors for Contract "IERC677Receiver" (solc 0.8.19, source ID 3):
+
+Anchors for Contract "CreateSubscription" (solc 0.8.19, source ID 39):
+- IC 99 -> Item 95
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 11..18, bytes 484..801, hits: 0)
+- IC 99 -> Item 96
+- Creation code
+  - Refers to item: Function "createSubscriptionUsingConfig" (location: source ID 39, lines 11..18, bytes 484..801, hits: 0)
+- IC 241 -> Item 97
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 12..13, bytes 569..615, hits: 0)
+- IC 241 -> Item 98
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 12..13, bytes 569..615, hits: 0)
+- IC 243 -> Item 99
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 12..13, bytes 597..615, hits: 0)
+- IC 289 -> Item 100
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 13..14, bytes 625..689, hits: 0)
+- IC 289 -> Item 101
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 13..14, bytes 625..689, hits: 0)
+- IC 413 -> Item 102
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 15..16, bytes 700..754, hits: 0)
+- IC 413 -> Item 103
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 15..16, bytes 700..754, hits: 0)
+- IC 415 -> Item 104
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 15..16, bytes 720..754, hits: 0)
+- IC 429 -> Item 105
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 16..17, bytes 764..794, hits: 0)
+- IC 429 -> Item 106
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 16..17, bytes 764..794, hits: 0)
+- IC 134 -> Item 107
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 19..35, bytes 807..1347, hits: 0)
+- IC 134 -> Item 108
+- Creation code
+  - Refers to item: Function "createSubscription" (location: source ID 39, lines 19..35, bytes 807..1347, hits: 0)
+- IC 445 -> Item 109
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 22..23, bytes 917..980, hits: 0)
+- IC 445 -> Item 110
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 22..23, bytes 917..980, hits: 0)
+- IC 503 -> Item 111
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 23..24, bytes 990..1009, hits: 0)
+- IC 503 -> Item 112
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 23..24, bytes 990..1009, hits: 0)
+- IC 600 -> Item 113
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 24..26, bytes 1019..1107, hits: 0)
+- IC 600 -> Item 114
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 24..26, bytes 1019..1107, hits: 0)
+- IC 602 -> Item 115
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 24..26, bytes 1035..1107, hits: 0)
+- IC 741 -> Item 116
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 26..27, bytes 1117..1135, hits: 0)
+- IC 741 -> Item 117
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 26..27, bytes 1117..1135, hits: 0)
+- IC 838 -> Item 118
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 28..29, bytes 1146..1192, hits: 0)
+- IC 838 -> Item 119
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 28..29, bytes 1146..1192, hits: 0)
+- IC 903 -> Item 120
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 29..32, bytes 1202..1299, hits: 0)
+- IC 903 -> Item 121
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 29..32, bytes 1202..1299, hits: 0)
+- IC 939 -> Item 122
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 33..34, bytes 1310..1340, hits: 0)
+- IC 939 -> Item 123
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 33..34, bytes 1310..1340, hits: 0)
+- IC 87 -> Item 124
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 36..39, bytes 1353..1423, hits: 0)
+- IC 87 -> Item 125
+- Creation code
+  - Refers to item: Function "run" (location: source ID 39, lines 36..39, bytes 1353..1423, hits: 0)
+- IC 224 -> Item 126
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 37..38, bytes 1385..1416, hits: 0)
+- IC 224 -> Item 127
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 37..38, bytes 1385..1416, hits: 0)
+
+Anchors for Contract "CommonBase" (solc 0.8.19, source ID 14):
+
+Anchors for Contract "TestBase" (solc 0.8.19, source ID 14):
+
+Anchors for Contract "safeconsole" (solc 0.8.19, source ID 33):
+
+Anchors for Contract "VRFConsumerBaseV2Plus" (solc 0.8.19, source ID 8):
+
+Anchors for Contract "FundSubscription" (solc 0.8.19, source ID 39):
+- IC 277 -> Item 128
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 44..51, bytes 1536..1921, hits: 0)
+- IC 277 -> Item 129
+- Creation code
+  - Refers to item: Function "fundSubscriptionUsingConfig" (location: source ID 39, lines 44..51, bytes 1536..1921, hits: 0)
+- IC 1499 -> Item 130
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 45..46, bytes 1592..1638, hits: 0)
+- IC 1499 -> Item 131
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 45..46, bytes 1592..1638, hits: 0)
+- IC 1501 -> Item 132
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 45..46, bytes 1620..1638, hits: 0)
+- IC 1547 -> Item 133
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 46..47, bytes 1648..1712, hits: 0)
+- IC 1547 -> Item 134
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 46..47, bytes 1648..1712, hits: 0)
+- IC 1671 -> Item 135
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 47..48, bytes 1722..1786, hits: 0)
+- IC 1671 -> Item 136
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 47..48, bytes 1722..1786, hits: 0)
+- IC 1795 -> Item 137
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 48..49, bytes 1796..1845, hits: 0)
+- IC 1795 -> Item 138
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 48..49, bytes 1796..1845, hits: 0)
+- IC 1919 -> Item 139
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 49..50, bytes 1855..1914, hits: 0)
+- IC 1919 -> Item 140
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 49..50, bytes 1855..1914, hits: 0)
+- IC 245 -> Item 141
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 52..80, bytes 1927..2759, hits: 0)
+- IC 245 -> Item 142
+- Creation code
+  - Refers to item: Function "fundSubscription" (location: source ID 39, lines 52..80, bytes 1927..2759, hits: 0)
+- IC 514 -> Item 143
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 57..58, bytes 2067..2119, hits: 0)
+- IC 514 -> Item 144
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 57..58, bytes 2067..2119, hits: 0)
+- IC 579 -> Item 145
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 58..59, bytes 2129..2181, hits: 0)
+- IC 579 -> Item 146
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 58..59, bytes 2129..2181, hits: 0)
+- IC 644 -> Item 147
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 59..60, bytes 2191..2232, hits: 0)
+- IC 644 -> Item 148
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 59..60, bytes 2191..2232, hits: 0)
+- IC 712 -> Item 149
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 61..62, bytes 2247..2278, hits: 0)
+- IC 712 -> Item 150
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 61..62, bytes 2247..2278, hits: 0)
+- IC 740 -> Item 151
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 0) (location: source ID 39, lines 61..71, bytes 2280..2502, hits: 0)
+- IC 1335 -> Item 152
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 1) (location: source ID 39, lines 61..78, bytes 2243..2716, hits: 0)
+- IC 740 -> Item 153
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 62..63, bytes 2294..2313, hits: 0)
+- IC 740 -> Item 154
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 62..63, bytes 2294..2313, hits: 0)
+- IC 837 -> Item 155
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 64..68, bytes 2328..2458, hits: 0)
+- IC 837 -> Item 156
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 64..68, bytes 2328..2458, hits: 0)
+- IC 979 -> Item 157
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 69..70, bytes 2473..2491, hits: 0)
+- IC 979 -> Item 158
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 69..70, bytes 2473..2491, hits: 0)
+- IC 1103 -> Item 159
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 71..72, bytes 2522..2541, hits: 0)
+- IC 1103 -> Item 160
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 71..72, bytes 2522..2541, hits: 0)
+- IC 1200 -> Item 161
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 72..77, bytes 2555..2710, hits: 0)
+- IC 1200 -> Item 162
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 72..77, bytes 2555..2710, hits: 0)
+- IC 1396 -> Item 163
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 77..78, bytes 2724..2742, hits: 0)
+- IC 1396 -> Item 164
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 77..78, bytes 2724..2742, hits: 0)
+- IC 391 -> Item 165
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 81..84, bytes 2765..2833, hits: 0)
+- IC 391 -> Item 166
+- Creation code
+  - Refers to item: Function "run" (location: source ID 39, lines 81..84, bytes 2765..2833, hits: 0)
+- IC 1956 -> Item 167
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 82..83, bytes 2797..2826, hits: 0)
+- IC 1956 -> Item 168
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 82..83, bytes 2797..2826, hits: 0)
+
+Anchors for Contract "stdMath" (solc 0.8.19, source ID 23):
+
+Anchors for Contract "StdCheats" (solc 0.8.19, source ID 18):
+
+Anchors for Contract "stdStorage" (solc 0.8.19, source ID 24):
+
+Anchors for Contract "stdError" (solc 0.8.19, source ID 20):
+
+Anchors for Contract "HelperConfig" (solc 0.8.19, source ID 38):
+- IC 186 -> Item 39
+- Runtime code
+  - Refers to item: Line (location: source ID 38, lines 36..39, bytes 1081..1172, hits: 7)
+- IC 186 -> Item 40
+- Runtime code
+  - Refers to item: Function "constructor" (location: source ID 38, lines 36..39, bytes 1081..1172, hits: 7)
+- IC 199 -> Item 41
+- Runtime code
+  - Refers to item: Line (location: source ID 38, lines 37..38, bytes 1105..1165, hits: 7)
+- IC 199 -> Item 42
+- Runtime code
+  - Refers to item: Statement (location: source ID 38, lines 37..38, bytes 1105..1165, hits: 7)
+- IC 462 -> Item 65
+- Runtime code
+  - Refers to item: Line (location: source ID 38, lines 56..72, bytes 1696..2397, hits: 7)
+- IC 462 -> Item 66
+- Runtime code
+  - Refers to item: Function "getSepoliaETHConfig" (location: source ID 38, lines 56..72, bytes 1696..2397, hits: 7)
+- IC 471 -> Item 67
+- Runtime code
+  - Refers to item: Line (location: source ID 38, lines 57..71, bytes 1780..2390, hits: 7)
+- IC 471 -> Item 68
+- Runtime code
+  - Refers to item: Statement (location: source ID 38, lines 57..71, bytes 1780..2390, hits: 7)
+- IC 573 -> Item 43
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 40..51, bytes 1178..1568, hits: 0)
+- IC 573 -> Item 44
+- Creation code
+  - Refers to item: Function "getConfigByChainID" (location: source ID 38, lines 40..51, bytes 1178..1568, hits: 0)
+- IC 2941 -> Item 45
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 43..44, bytes 1289..1341, hits: 14)
+- IC 2941 -> Item 46
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 43..44, bytes 1289..1341, hits: 14)
+- IC 3048 -> Item 47
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 0) (location: source ID 38, lines 43..46, bytes 1343..1398, hits: 0)
+- IC 3363 -> Item 48
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 1) (location: source ID 38, lines 43..49, bytes 1285..1504, hits: 0)
+- IC 3048 -> Item 49
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 44..45, bytes 1357..1387, hits: 0)
+- IC 3048 -> Item 50
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 44..45, bytes 1357..1387, hits: 0)
+- IC 3339 -> Item 51
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 45..46, bytes 1408..1433, hits: 14)
+- IC 3339 -> Item 52
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 45..46, bytes 1408..1433, hits: 14)
+- IC 3346 -> Item 53
+- Creation code
+  - Refers to item: Branch (branch: 1, path: 0) (location: source ID 38, lines 45..48, bytes 1435..1494, hits: 14)
+- IC 3363 -> Item 54
+- Creation code
+  - Refers to item: Branch (branch: 1, path: 1) (location: source ID 38, lines 45..49, bytes 1404..1531, hits: 0)
+- IC 3346 -> Item 55
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 46..47, bytes 1449..1483, hits: 14)
+- IC 3346 -> Item 56
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 46..47, bytes 1449..1483, hits: 14)
+- IC 3346 -> Item 57
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 46..47, bytes 1456..1483, hits: 14)
+- IC 3364 -> Item 58
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 48..49, bytes 1514..1551, hits: 0)
+- IC 3364 -> Item 59
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 48..49, bytes 1514..1551, hits: 0)
+- IC 471 -> Item 60
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 52..55, bytes 1574..1690, hits: 14)
+- IC 471 -> Item 61
+- Creation code
+  - Refers to item: Function "getConfig" (location: source ID 38, lines 52..55, bytes 1574..1690, hits: 14)
+- IC 2653 -> Item 62
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 53..54, bytes 1643..1683, hits: 14)
+- IC 2653 -> Item 63
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 53..54, bytes 1643..1683, hits: 14)
+- IC 2653 -> Item 64
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 53..54, bytes 1650..1683, hits: 14)
+- IC 505 -> Item 65
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 56..72, bytes 1696..2397, hits: 7)
+- IC 505 -> Item 66
+- Creation code
+  - Refers to item: Function "getSepoliaETHConfig" (location: source ID 38, lines 56..72, bytes 1696..2397, hits: 7)
+- IC 2679 -> Item 67
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 57..71, bytes 1780..2390, hits: 7)
+- IC 2679 -> Item 68
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 57..71, bytes 1780..2390, hits: 7)
+- IC 437 -> Item 69
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 73..108, bytes 2403..3589, hits: 0)
+- IC 437 -> Item 70
+- Creation code
+  - Refers to item: Function "getOrCreateAnvilETHConfig" (location: source ID 38, lines 73..108, bytes 2403..3589, hits: 0)
+- IC 994 -> Item 71
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 74..75, bytes 2492..2539, hits: 14)
+- IC 994 -> Item 72
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 74..75, bytes 2492..2539, hits: 14)
+- IC 1084 -> Item 73
+- Creation code
+  - Refers to item: Branch (branch: 2, path: 0) (location: source ID 38, lines 74..77, bytes 2541..2591, hits: 7)
+- IC 1084 -> Item 74
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 75..76, bytes 2555..2580, hits: 7)
+- IC 1084 -> Item 75
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 75..76, bytes 2555..2580, hits: 7)
+- IC 1376 -> Item 76
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 78..79, bytes 2601..2620, hits: 7)
+- IC 1376 -> Item 77
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 78..79, bytes 2601..2620, hits: 7)
+- IC 1473 -> Item 78
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 79..84, bytes 2630..2801, hits: 7)
+- IC 1473 -> Item 79
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 79..84, bytes 2630..2801, hits: 7)
+- IC 1475 -> Item 80
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 79..84, bytes 2674..2801, hits: 7)
+- IC 1591 -> Item 81
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 84..85, bytes 2811..2848, hits: 7)
+- IC 1591 -> Item 82
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 84..85, bytes 2811..2848, hits: 7)
+- IC 1593 -> Item 83
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 84..85, bytes 2833..2848, hits: 7)
+- IC 1639 -> Item 84
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 87..88, bytes 2934..2989, hits: 7)
+- IC 1639 -> Item 85
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 87..88, bytes 2934..2989, hits: 7)
+- IC 1641 -> Item 86
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 87..88, bytes 2950..2989, hits: 7)
+- IC 1759 -> Item 87
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 90..91, bytes 3050..3101, hits: 7)
+- IC 1759 -> Item 88
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 90..91, bytes 3050..3101, hits: 7)
+- IC 1901 -> Item 89
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 92..93, bytes 3112..3130, hits: 7)
+- IC 1901 -> Item 90
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 92..93, bytes 3112..3130, hits: 7)
+- IC 1998 -> Item 91
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 94..105, bytes 3141..3546, hits: 7)
+- IC 1998 -> Item 92
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 94..105, bytes 3141..3546, hits: 7)
+- IC 2371 -> Item 93
+- Creation code
+  - Refers to item: Line (location: source ID 38, lines 106..107, bytes 3557..3582, hits: 7)
+- IC 2371 -> Item 94
+- Creation code
+  - Refers to item: Statement (location: source ID 38, lines 106..107, bytes 3557..3582, hits: 7)
+
+Anchors for Contract "stdStorageSafe" (solc 0.8.19, source ID 24):
+
+Anchors for Contract "EnumerableSet" (solc 0.8.19, source ID 6):
+
+Anchors for Contract "VmSafe" (solc 0.8.19, source ID 29):
+
+Anchors for Contract "Raffle" (solc 0.8.19, source ID 40):
+- IC 6 -> Item 201
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 72..89, bytes 1947..2501, hits: 7)
+- IC 6 -> Item 202
+- Runtime code
+  - Refers to item: Function "constructor" (location: source ID 40, lines 72..89, bytes 1947..2501, hits: 7)
+- IC 482 -> Item 203
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 80..81, bytes 2194..2221, hits: 7)
+- IC 482 -> Item 204
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 80..81, bytes 2194..2221, hits: 7)
+- IC 490 -> Item 205
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 81..82, bytes 2231..2252, hits: 7)
+- IC 490 -> Item 206
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 81..82, bytes 2231..2252, hits: 7)
+- IC 498 -> Item 207
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 82..83, bytes 2262..2281, hits: 7)
+- IC 498 -> Item 208
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 82..83, bytes 2262..2281, hits: 7)
+- IC 505 -> Item 209
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 83..84, bytes 2291..2324, hits: 7)
+- IC 505 -> Item 210
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 83..84, bytes 2291..2324, hits: 7)
+- IC 513 -> Item 211
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 84..85, bytes 2371..2408, hits: 7)
+- IC 513 -> Item 212
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 84..85, bytes 2371..2408, hits: 7)
+- IC 533 -> Item 213
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 86..87, bytes 2419..2452, hits: 7)
+- IC 533 -> Item 214
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 86..87, bytes 2419..2452, hits: 7)
+- IC 540 -> Item 215
+- Runtime code
+  - Refers to item: Line (location: source ID 40, lines 87..88, bytes 2462..2494, hits: 7)
+- IC 540 -> Item 216
+- Runtime code
+  - Refers to item: Statement (location: source ID 40, lines 87..88, bytes 2462..2494, hits: 7)
+- IC 299 -> Item 217
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 90..105, bytes 2507..3053, hits: 5)
+- IC 299 -> Item 218
+- Creation code
+  - Refers to item: Function "enterRaffle" (location: source ID 40, lines 90..105, bytes 2507..3053, hits: 5)
+- IC 908 -> Item 219
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 93..94, bytes 2702..2727, hits: 5)
+- IC 908 -> Item 220
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 93..94, bytes 2702..2727, hits: 5)
+- IC 948 -> Item 221
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 0) (location: source ID 40, lines 93..96, bytes 2729..2792, hits: 1)
+- IC 948 -> Item 222
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 94..95, bytes 2743..2781, hits: 1)
+- IC 948 -> Item 223
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 94..95, bytes 2743..2781, hits: 1)
+- IC 998 -> Item 224
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 96..97, bytes 2805..2838, hits: 4)
+- IC 998 -> Item 225
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 96..97, bytes 2805..2838, hits: 4)
+- IC 1057 -> Item 226
+- Creation code
+  - Refers to item: Branch (branch: 1, path: 0) (location: source ID 40, lines 96..99, bytes 2840..2895, hits: 1)
+- IC 1057 -> Item 227
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 97..98, bytes 2854..2884, hits: 1)
+- IC 1057 -> Item 228
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 97..98, bytes 2854..2884, hits: 1)
+- IC 1107 -> Item 229
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 100..101, bytes 2905..2940, hits: 3)
+- IC 1107 -> Item 230
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 100..101, bytes 2905..2940, hits: 3)
+- IC 1206 -> Item 231
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 103..104, bytes 3018..3046, hits: 3)
+- IC 1206 -> Item 232
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 103..104, bytes 3018..3046, hits: 3)
+- IC 309 -> Item 233
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 120..132, bytes 3628..4143, hits: 2)
+- IC 309 -> Item 234
+- Creation code
+  - Refers to item: Function "checkUpKeep" (location: source ID 40, lines 120..132, bytes 3628..4143, hits: 2)
+- IC 1279 -> Item 235
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 123..125, bytes 3775..3859, hits: 4)
+- IC 1279 -> Item 236
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 123..125, bytes 3775..3859, hits: 4)
+- IC 1332 -> Item 237
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 125..126, bytes 3869..3918, hits: 4)
+- IC 1332 -> Item 238
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 125..126, bytes 3869..3918, hits: 4)
+- IC 1390 -> Item 239
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 126..127, bytes 3928..3968, hits: 4)
+- IC 1390 -> Item 240
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 126..127, bytes 3928..3968, hits: 4)
+- IC 1402 -> Item 241
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 127..128, bytes 3978..4021, hits: 4)
+- IC 1402 -> Item 242
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 127..128, bytes 3978..4021, hits: 4)
+- IC 1404 -> Item 243
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 127..128, bytes 3996..4021, hits: 4)
+- IC 1409 -> Item 244
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 129..130, bytes 4032..4098, hits: 4)
+- IC 1409 -> Item 245
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 129..130, bytes 4032..4098, hits: 4)
+- IC 1439 -> Item 246
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 130..131, bytes 4108..4136, hits: 4)
+- IC 1439 -> Item 247
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 130..131, bytes 4108..4136, hits: 4)
+- IC 521 -> Item 248
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 136..167, bytes 4301..5499, hits: 2)
+- IC 521 -> Item 249
+- Creation code
+  - Refers to item: Function "performUpKeep" (location: source ID 40, lines 136..167, bytes 4301..5499, hits: 2)
+- IC 2472 -> Item 250
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 138..139, bytes 4416..4464, hits: 2)
+- IC 2472 -> Item 251
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 138..139, bytes 4416..4464, hits: 2)
+- IC 2525 -> Item 252
+- Creation code
+  - Refers to item: Branch (branch: 2, path: 0) (location: source ID 40, lines 138..141, bytes 4466..4499, hits: 0)
+- IC 2525 -> Item 253
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 139..140, bytes 4480..4488, hits: 0)
+- IC 2525 -> Item 254
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 139..140, bytes 4480..4488, hits: 0)
+- IC 2530 -> Item 255
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 142..143, bytes 4509..4548, hits: 2)
+- IC 2530 -> Item 256
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 142..143, bytes 4509..4548, hits: 2)
+- IC 2532 -> Item 257
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 142..143, bytes 4533..4548, hits: 2)
+- IC 2559 -> Item 258
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 143..144, bytes 4562..4575, hits: 2)
+- IC 2559 -> Item 259
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 143..144, bytes 4562..4575, hits: 2)
+- IC 2564 -> Item 260
+- Creation code
+  - Refers to item: Branch (branch: 3, path: 0) (location: source ID 40, lines 143..150, bytes 4577..4759, hits: 0)
+- IC 2564 -> Item 261
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 144..149, bytes 4591..4748, hits: 0)
+- IC 2564 -> Item 262
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 144..149, bytes 4591..4748, hits: 0)
+- IC 2667 -> Item 263
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 151..152, bytes 4769..4808, hits: 2)
+- IC 2667 -> Item 264
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 151..152, bytes 4769..4808, hits: 2)
+- IC 2710 -> Item 265
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 153..165, bytes 4819..5413, hits: 2)
+- IC 2710 -> Item 266
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 153..165, bytes 4819..5413, hits: 2)
+- IC 2868 -> Item 267
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 165..166, bytes 5448..5492, hits: 2)
+- IC 2868 -> Item 268
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 165..166, bytes 5448..5492, hits: 2)
+- IC 3122 -> Item 269
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 169..191, bytes 5555..6318, hits: 0)
+- IC 3122 -> Item 270
+- Creation code
+  - Refers to item: Function "fulfillRandomWords" (location: source ID 40, lines 169..191, bytes 5555..6318, hits: 0)
+- IC 3123 -> Item 271
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 177..178, bytes 5760..5817, hits: 0)
+- IC 3123 -> Item 272
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 177..178, bytes 5760..5817, hits: 0)
+- IC 3125 -> Item 273
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 177..178, bytes 5784..5817, hits: 0)
+- IC 3170 -> Item 274
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 178..179, bytes 5827..5882, hits: 0)
+- IC 3170 -> Item 275
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 178..179, bytes 5827..5882, hits: 0)
+- IC 3237 -> Item 276
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 179..180, bytes 5892..5921, hits: 0)
+- IC 3237 -> Item 277
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 179..180, bytes 5892..5921, hits: 0)
+- IC 3302 -> Item 278
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 180..181, bytes 5931..5963, hits: 0)
+- IC 3302 -> Item 279
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 180..181, bytes 5931..5963, hits: 0)
+- IC 3345 -> Item 280
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 181..182, bytes 5973..6009, hits: 0)
+- IC 3345 -> Item 281
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 181..182, bytes 5973..6009, hits: 0)
+- IC 3441 -> Item 282
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 182..183, bytes 6019..6052, hits: 0)
+- IC 3441 -> Item 283
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 182..183, bytes 6019..6052, hits: 0)
+- IC 3448 -> Item 284
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 183..184, bytes 6062..6095, hits: 0)
+- IC 3448 -> Item 285
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 183..184, bytes 6062..6095, hits: 0)
+- IC 3549 -> Item 286
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 186..187, bytes 6162..6232, hits: 0)
+- IC 3549 -> Item 287
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 186..187, bytes 6162..6232, hits: 0)
+- IC 3551 -> Item 288
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 186..187, bytes 6181..6232, hits: 0)
+- IC 3657 -> Item 289
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 187..188, bytes 6246..6254, hits: 0)
+- IC 3657 -> Item 290
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 187..188, bytes 6246..6254, hits: 0)
+- IC 3662 -> Item 291
+- Creation code
+  - Refers to item: Branch (branch: 4, path: 0) (location: source ID 40, lines 187..190, bytes 6256..6312, hits: 0)
+- IC 3662 -> Item 292
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 188..189, bytes 6270..6301, hits: 0)
+- IC 3662 -> Item 293
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 188..189, bytes 6270..6301, hits: 0)
+- IC 172 -> Item 294
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 192..195, bytes 6324..6419, hits: 0)
+- IC 172 -> Item 295
+- Creation code
+  - Refers to item: Function "getEntranceFee" (location: source ID 40, lines 192..195, bytes 6324..6419, hits: 0)
+- IC 649 -> Item 296
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 193..194, bytes 6392..6412, hits: 0)
+- IC 649 -> Item 297
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 193..194, bytes 6392..6412, hits: 0)
+- IC 215 -> Item 298
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 196..199, bytes 6425..6524, hits: 1)
+- IC 215 -> Item 299
+- Creation code
+  - Refers to item: Function "getRaffleState" (location: source ID 40, lines 196..199, bytes 6425..6524, hits: 1)
+- IC 689 -> Item 300
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 197..198, bytes 6497..6517, hits: 1)
+- IC 689 -> Item 301
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 197..198, bytes 6497..6517, hits: 1)
+- IC 544 -> Item 302
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 200..203, bytes 6530..6652, hits: 1)
+- IC 544 -> Item 303
+- Creation code
+  - Refers to item: Function "getPlayer" (location: source ID 40, lines 200..203, bytes 6530..6652, hits: 1)
+- IC 3033 -> Item 304
+- Creation code
+  - Refers to item: Line (location: source ID 40, lines 201..202, bytes 6614..6645, hits: 1)
+- IC 3033 -> Item 305
+- Creation code
+  - Refers to item: Statement (location: source ID 40, lines 201..202, bytes 6614..6645, hits: 1)
+
+Anchors for Contract "IVRFCoordinatorV2Plus" (solc 0.8.19, source ID 9):
+
+Anchors for Contract "SubscriptionAPI" (solc 0.8.19, source ID 7):
+
+Anchors for Contract "console" (solc 0.8.19, source ID 30):
+
+Anchors for Contract "LinkTokenInterface" (solc 0.8.19, source ID 5):
+
+Anchors for Contract "IVRFSubscriptionV2Plus" (solc 0.8.19, source ID 11):
+
+Anchors for Contract "DeployRaffle" (solc 0.8.19, source ID 37):
+- IC 156 -> Item 0
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 12..15, bytes 377..432, hits: 0)
+- IC 156 -> Item 1
+- Creation code
+  - Refers to item: Function "run" (location: source ID 37, lines 12..15, bytes 377..432, hits: 0)
+- IC 1361 -> Item 2
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 13..14, bytes 409..425, hits: 0)
+- IC 1361 -> Item 3
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 13..14, bytes 409..425, hits: 0)
+- IC 87 -> Item 4
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 16..54, bytes 438..1726, hits: 7)
+- IC 87 -> Item 5
+- Creation code
+  - Refers to item: Function "deployContract" (location: source ID 37, lines 16..54, bytes 438..1726, hits: 7)
+- IC 206 -> Item 6
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 17..18, bytes 512..558, hits: 7)
+- IC 206 -> Item 7
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 17..18, bytes 512..558, hits: 7)
+- IC 208 -> Item 8
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 17..18, bytes 540..558, hits: 7)
+- IC 254 -> Item 9
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 18..19, bytes 568..635, hits: 7)
+- IC 254 -> Item 10
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 18..19, bytes 568..635, hits: 7)
+- IC 256 -> Item 11
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 18..19, bytes 611..635, hits: 7)
+- IC 374 -> Item 12
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 20..21, bytes 650..676, hits: 7)
+- IC 374 -> Item 13
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 20..21, bytes 650..676, hits: 7)
+- IC 387 -> Item 14
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 0) (location: source ID 37, lines 20..33, bytes 678..1184, hits: 0)
+- IC 387 -> Item 15
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 21..22, bytes 692..756, hits: 0)
+- IC 387 -> Item 16
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 21..22, bytes 692..756, hits: 0)
+- IC 389 -> Item 17
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 21..22, bytes 732..756, hits: 0)
+- IC 435 -> Item 18
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 22..24, bytes 770..896, hits: 0)
+- IC 435 -> Item 19
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 22..24, bytes 770..896, hits: 0)
+- IC 629 -> Item 20
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 26..27, bytes 947..1005, hits: 0)
+- IC 629 -> Item 21
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 26..27, bytes 947..1005, hits: 0)
+- IC 631 -> Item 22
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 26..27, bytes 983..1005, hits: 0)
+- IC 677 -> Item 23
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 27..32, bytes 1019..1173, hits: 0)
+- IC 677 -> Item 24
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 27..32, bytes 1019..1173, hits: 0)
+- IC 828 -> Item 25
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 34..35, bytes 1194..1213, hits: 7)
+- IC 828 -> Item 26
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 34..35, bytes 1194..1213, hits: 7)
+- IC 925 -> Item 27
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 35..43, bytes 1223..1455, hits: 7)
+- IC 925 -> Item 28
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 35..43, bytes 1223..1455, hits: 7)
+- IC 927 -> Item 29
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 35..43, bytes 1239..1455, hits: 7)
+- IC 1041 -> Item 30
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 43..44, bytes 1465..1483, hits: 7)
+- IC 1041 -> Item 31
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 43..44, bytes 1465..1483, hits: 7)
+- IC 1138 -> Item 32
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 45..46, bytes 1494..1537, hits: 7)
+- IC 1138 -> Item 33
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 45..46, bytes 1494..1537, hits: 7)
+- IC 1140 -> Item 34
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 45..46, bytes 1520..1537, hits: 7)
+- IC 1186 -> Item 35
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 46..51, bytes 1547..1679, hits: 7)
+- IC 1186 -> Item 36
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 46..51, bytes 1547..1679, hits: 7)
+- IC 1309 -> Item 37
+- Creation code
+  - Refers to item: Line (location: source ID 37, lines 52..53, bytes 1690..1719, hits: 7)
+- IC 1309 -> Item 38
+- Creation code
+  - Refers to item: Statement (location: source ID 37, lines 52..53, bytes 1690..1719, hits: 7)
+
+Anchors for Contract "ConfirmedOwner" (solc 0.8.19, source ID 0):
+
+Anchors for Contract "ScriptBase" (solc 0.8.19, source ID 14):
+
+Anchors for Contract "ConfirmedOwnerWithProposal" (solc 0.8.19, source ID 1):
+
+Anchors for Contract "Script" (solc 0.8.19, source ID 15):
+
+Anchors for Contract "Vm" (solc 0.8.19, source ID 29):
+
+Anchors for Contract "RaffleTest" (solc 0.8.19, source ID 42):
+
+Anchors for Contract "IVRFMigratableConsumerV2Plus" (solc 0.8.19, source ID 10):
+
+Anchors for Contract "AddConsumer" (solc 0.8.19, source ID 39):
+- IC 119 -> Item 169
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 87..93, bytes 2874..3211, hits: 0)
+- IC 119 -> Item 170
+- Creation code
+  - Refers to item: Function "addConsumerUsingConfig" (location: source ID 39, lines 87..93, bytes 2874..3211, hits: 0)
+- IC 719 -> Item 171
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 88..89, bytes 2953..2999, hits: 0)
+- IC 719 -> Item 172
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 88..89, bytes 2953..2999, hits: 0)
+- IC 721 -> Item 173
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 88..89, bytes 2981..2999, hits: 0)
+- IC 767 -> Item 174
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 89..90, bytes 3009..3064, hits: 0)
+- IC 767 -> Item 175
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 89..90, bytes 3009..3064, hits: 0)
+- IC 891 -> Item 176
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 90..91, bytes 3074..3138, hits: 0)
+- IC 891 -> Item 177
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 90..91, bytes 3074..3138, hits: 0)
+- IC 1015 -> Item 178
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 91..92, bytes 3148..3204, hits: 0)
+- IC 1015 -> Item 179
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 91..92, bytes 3148..3204, hits: 0)
+- IC 87 -> Item 180
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 94..109, bytes 3217..3718, hits: 7)
+- IC 87 -> Item 181
+- Creation code
+  - Refers to item: Function "addConsumer" (location: source ID 39, lines 94..109, bytes 3217..3718, hits: 7)
+- IC 198 -> Item 182
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 99..100, bytes 3352..3422, hits: 7)
+- IC 198 -> Item 183
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 99..100, bytes 3352..3422, hits: 7)
+- IC 235 -> Item 184
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 100..101, bytes 3432..3481, hits: 7)
+- IC 235 -> Item 185
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 100..101, bytes 3432..3481, hits: 7)
+- IC 300 -> Item 186
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 101..102, bytes 3491..3533, hits: 7)
+- IC 300 -> Item 187
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 101..102, bytes 3491..3533, hits: 7)
+- IC 386 -> Item 188
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 102..103, bytes 3543..3562, hits: 7)
+- IC 386 -> Item 189
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 102..103, bytes 3543..3562, hits: 7)
+- IC 483 -> Item 190
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 103..107, bytes 3572..3683, hits: 7)
+- IC 483 -> Item 191
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 103..107, bytes 3572..3683, hits: 7)
+- IC 617 -> Item 192
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 107..108, bytes 3693..3711, hits: 7)
+- IC 617 -> Item 193
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 107..108, bytes 3693..3711, hits: 7)
+- IC 151 -> Item 194
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 110..117, bytes 3724..3947, hits: 0)
+- IC 151 -> Item 195
+- Creation code
+  - Refers to item: Function "run" (location: source ID 39, lines 110..117, bytes 3724..3947, hits: 0)
+- IC 1034 -> Item 196
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 111..115, bytes 3758..3886, hits: 0)
+- IC 1034 -> Item 197
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 111..115, bytes 3758..3886, hits: 0)
+- IC 1036 -> Item 198
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 111..115, bytes 3789..3886, hits: 0)
+- IC 1103 -> Item 199
+- Creation code
+  - Refers to item: Line (location: source ID 39, lines 115..116, bytes 3896..3940, hits: 0)
+- IC 1103 -> Item 200
+- Creation code
+  - Refers to item: Statement (location: source ID 39, lines 115..116, bytes 3896..3940, hits: 0)
+
+Anchors for Contract "StdStyle" (solc 0.8.19, source ID 25):
+
+Anchors for Contract "LinkToken" (solc 0.8.19, source ID 41):
+- IC 5 -> Item 306
+- Runtime code
+  - Refers to item: Line (location: source ID 41, lines 19..22, bytes 452..553, hits: 7)
+- IC 5 -> Item 307
+- Runtime code
+  - Refers to item: Function "constructor" (location: source ID 41, lines 19..22, bytes 452..553, hits: 7)
+- IC 213 -> Item 308
+- Runtime code
+  - Refers to item: Line (location: source ID 41, lines 20..21, bytes 513..546, hits: 7)
+- IC 213 -> Item 309
+- Runtime code
+  - Refers to item: Statement (location: source ID 41, lines 20..21, bytes 513..546, hits: 7)
+- IC 503 -> Item 310
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 23..26, bytes 559..640, hits: 0)
+- IC 503 -> Item 311
+- Creation code
+  - Refers to item: Function "mint" (location: source ID 41, lines 23..26, bytes 559..640, hits: 0)
+- IC 2040 -> Item 312
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 24..25, bytes 617..633, hits: 0)
+- IC 2040 -> Item 313
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 24..25, bytes 617..633, hits: 0)
+- IC 455 -> Item 314
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 40..53, bytes 1063..1474, hits: 0)
+- IC 455 -> Item 315
+- Creation code
+  - Refers to item: Function "transferAndCall" (location: source ID 41, lines 40..53, bytes 1063..1474, hits: 0)
+- IC 1889 -> Item 316
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 45..46, bytes 1215..1242, hits: 0)
+- IC 1889 -> Item 317
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 45..46, bytes 1215..1242, hits: 0)
+- IC 1900 -> Item 318
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 47..48, bytes 1310..1355, hits: 0)
+- IC 1900 -> Item 319
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 47..48, bytes 1310..1355, hits: 0)
+- IC 2003 -> Item 320
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 48..49, bytes 1369..1384, hits: 0)
+- IC 2003 -> Item 321
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 48..49, bytes 1369..1384, hits: 0)
+- IC 2017 -> Item 322
+- Creation code
+  - Refers to item: Branch (branch: 0, path: 0) (location: source ID 41, lines 48..51, bytes 1386..1447, hits: 0)
+- IC 2017 -> Item 323
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 49..50, bytes 1400..1436, hits: 0)
+- IC 2017 -> Item 324
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 49..50, bytes 1400..1436, hits: 0)
+- IC 2029 -> Item 325
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 51..52, bytes 1456..1467, hits: 0)
+- IC 2029 -> Item 326
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 51..52, bytes 1456..1467, hits: 0)
+- IC 3476 -> Item 327
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 56..64, bytes 1496..1732, hits: 0)
+- IC 3476 -> Item 328
+- Creation code
+  - Refers to item: Function "contractFallback" (location: source ID 41, lines 56..64, bytes 1496..1732, hits: 0)
+- IC 3477 -> Item 329
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 61..62, bytes 1619..1664, hits: 0)
+- IC 3477 -> Item 330
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 61..62, bytes 1619..1664, hits: 0)
+- IC 3482 -> Item 331
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 62..63, bytes 1674..1725, hits: 0)
+- IC 3482 -> Item 332
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 62..63, bytes 1674..1725, hits: 0)
+- IC 3457 -> Item 333
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 65..72, bytes 1738..1937, hits: 0)
+- IC 3457 -> Item 334
+- Creation code
+  - Refers to item: Function "isContract" (location: source ID 41, lines 65..72, bytes 1738..1937, hits: 0)
+- IC 3460 -> Item 335
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 66..67, bytes 1819..1833, hits: 0)
+- IC 3460 -> Item 336
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 66..67, bytes 1819..1833, hits: 0)
+- IC 3461 -> Item 337
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 68..69, bytes 1866..1894, hits: 0)
+- IC 3461 -> Item 338
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 68..69, bytes 1866..1894, hits: 0)
+- IC 3465 -> Item 339
+- Creation code
+  - Refers to item: Line (location: source ID 41, lines 70..71, bytes 1913..1930, hits: 0)
+- IC 3465 -> Item 340
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 70..71, bytes 1913..1930, hits: 0)
+- IC 3465 -> Item 341
+- Creation code
+  - Refers to item: Statement (location: source ID 41, lines 70..71, bytes 1920..1930, hits: 0)
+
+Anchors for Contract "ERC20" (solc 0.8.19, source ID 36):
+
+Anchors for Contract "CodeConstants" (solc 0.8.19, source ID 38):
+
+Anchors for Contract "StdAssertions" (solc 0.8.19, source ID 16):
+
+Anchors for Contract "StdChains" (solc 0.8.19, source ID 17):
+
+Anchors for Contract "stdJson" (solc 0.8.19, source ID 22):
+
+Anchors for Contract "VRFCoordinatorV2_5Mock" (solc 0.8.19, source ID 13):
+
